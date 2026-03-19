@@ -1,0 +1,103 @@
+1. Git Configuration
+--------------------
+git config --global user.name "Your Name"		Set username
+git config --global user.email "email@example.com"	Set email
+git config --global init.defaultBranch "branchname"
+git config --list					View all configs
+git config --global core.editor "code"			Set default editor
+git config --global --unset user.email			Remove config
+
+2. Repository Setup
+--------------------
+git init			Initialize new repository
+git clone <repo_url>		Clone remote repository
+git clone <repo_url> <folder>	Clone into specific folder
+
+3. Basic Workflow
+--------------------
+git status			Check repo status
+git add <file>			Stage a file
+git add .			Stage all changes
+git commit -m "message"		Commit changes
+git commit -am "message"	Add + commit tracked files
+
+4. Branching and Head
+--------------------
+git branch			List branches
+git branch <name>		Create branch
+git switch <branch>		Switch branch
+git switch --detach <commit>	Change head
+git switch -b <branch>		Create & switch
+git switch -c <branch> <commit>	Create & switch branch by commit code
+git branch -d <branch>		Delete branch
+git branch -D <branch>		Force delete
+
+5. Merging & Rebase
+--------------------
+git merge <branch>		Merge branch
+git rebase <branch>		Rebase branch
+git rebase -i HEAD~3		Interactive rebase
+git rebase --continue		Continue the rebase
+git rebase --skip		Skip problematic commit
+git merge --abort		Abort merge
+git rebase --abort		Abort rebase
+
+6. Remote Repositories
+---------------------
+git remote -v			List remotes
+git remote add origin <url>	Add remote
+git remote remove origin	Remove remote
+git push origin <branch>	Push branch
+git push -u origin main		Set upstream
+git pull			Fetch + merge
+git fetch			Fetch only
+
+7. Logs & History
+---------------------
+git log				Full commit history
+git log --oneline		Short log
+git log --graph --all		Visual history
+git show <commit>		Show commit details
+
+8. Diff & Comparison
+---------------------
+git diff			Working directory diff
+git diff --staged		Staged diff
+git diff branch1 branch2	Branch comparison
+
+9. Undo & Reset
+---------------------
+git reset <file>		Unstage file
+git reset --soft HEAD~1		Undo commit (keep changes)
+git reset --hard HEAD~1		Delete commit & changes
+git revert <commit>		Safe undo commit
+
+10. Stash
+----------------------
+git stash			Save work temporarily
+git stash list			List stashes
+git stash apply			Apply stash
+git stash pop			Apply & delete
+git stash drop			Delete stash
+
+11. Tags
+----------------------
+git tag				List tags
+git tag v1.0			Create tag
+git tag -a v1.0 -m "msg"	Annotated tag
+git push origin --tags		Push tags
+
+12. Clean & Maintenance
+----------------------
+git clean -f			Remove untracked files
+git clean -fd			Remove files & folders
+git gc				Garbage collection
+git fsck			Check repo integrity
+
+13. Advanced / Pro Stuff
+----------------------
+git cherry-pick <commit>	Pick commit
+git blame <file>		Line-by-line author
+git bisect			Find bad commit
+git submodule add <url>		Add submodule
+git worktree add		Multiple worktrees
